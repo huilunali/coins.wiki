@@ -55,6 +55,7 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 
 ![Text Link](http://www.ikmk.at/mk-edit/images/n58/58595/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Victory standing right, resting left foot on helmet, inscribing OB CIV SERV on shield attached to palm-tree; Judaea seated right." Image courtesy of the Münzkabinett Berlin.
 
+
 ---
 **Celebrating Vespasian's Triumph**
 
