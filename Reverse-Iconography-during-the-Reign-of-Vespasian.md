@@ -34,11 +34,11 @@ Titus and Domitian still appeared on the reverses of Vespasian coins in the late
 
 Vespasian came to power in a time of crisis: before his military victory in the civil war, each emperor had a very short-lived reign that ended in a violent overthrow. Vespasian did not want to face the same fate as his predecessors. He needed and the Roman Empire needed something that was nonexistent during the time of the previous three emperors: security and stability. One way Vespasian planned to stabilize the conflict-torn empire was by assuring the people that he would not be like the three emperors who ruled briefly before him. He made both his sons heirs to the empire, to prevent another power  vacuum from happening, should he die or be overthrown. Similar to how he made his name and face known throughout the empire by minting coins in his image, Vespasian informed the people of his heirs by minting images of them onto the reverses of his coin to complement his own portrait on the obverses.
 
----
+**Triumph in Judea**
 
-**Celebrating the Triumph in Judea**
+During Vespasian's reign, there was strife away from Rome. The Great Jewish Revolt broke out in Judea (modern-day Israel), escalating a conflict between the Romans and the Judean forces. Vespasian's son Titus fought in Judea to suppress the revolt ultimately defeated the rebel forces at the Siege of Jerusalem. 
 
-
+![Text Link](http://www.ikmk.at/mk-edit/images/n58/58595/rs_opt.jpg) 
 ---
 
 **Vespasian's Reverse Iconography, as a Whole**
