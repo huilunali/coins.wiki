@@ -59,6 +59,7 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 
 
 ---
+
 **Celebrating Vespasian's Triumph**
 
 10 out of the 124 issues with Victory show Vespasian himself with the personification, connecting the emperor with his triumph. Vespasian himself even also appears alongside Judea, replacing the role of Victory as seen in more common issues. In many reverse types, Judea is a small, vulnerable figure, sitting next to a palm tree, with either a larger and more powerful Victory or Vespasian on the other side. This iconography symbolize Vespasian's great victory over Judea, crushed and helpless after the Siege of Jerusalem.
