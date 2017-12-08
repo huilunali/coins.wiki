@@ -64,7 +64,11 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 
 10 out of the 124 issues with Victory show Vespasian himself with the personification, connecting the emperor with his triumph. Vespasian himself even also appears alongside Judea, replacing the role of Victory as seen in more common issues. In many reverse types, Judea is a small, vulnerable figure, sitting next to a palm tree, with either a larger and more powerful Victory or Vespasian on the other side. This iconography symbolize Vespasian's great victory over Judea, crushed and helpless after the Siege of Jerusalem.
 
-![Text Link](http://ikmk.smb.museum/mk-edit/images/n6/6873/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Vespasian, in military dress, standing right, holding spear and parazonium, foot on helmet; Judaea, right, seated right, under palm-tree." Image courtesy of the Münzkabinett Berlin.
+![Text Link](http://ikmk.smb.museum/mk-edit/images/n6/6873/rs_opt.jpg) 
+
+"“Vespasian, in military dress, standing right, holding spear and parazonium, foot on helmet; Judaea, right, seated right, under palm-tree." (Online Coins of the Roman Empire) Image courtesy of the Münzkabinett Berlin.
+
+
 ---
 
 **Victory and Peace**
