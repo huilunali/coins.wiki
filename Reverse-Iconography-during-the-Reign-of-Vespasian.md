@@ -1,6 +1,6 @@
 **Who was Vespasian?**
 
-Titus Flavius Caesar Vespasianus Augustus became Emperor at the end of 69 C.E., a tumultuous time known as the Year of the Four Emperors. After a year of political strife and civil war in Rome after the death of the emperor Nero in 68, Vespasian prevailed over three other emperors who were striving for power. Unlike his three predecessors, whose claims to the throne lasted less than a year, he ruled over the Roman Empire until his death in 79. His previous military experience carried over to his reign as emperor. Even after winning the civil war in Rome, Vespasian still had turmoil to address in the vast Roman Empire.  
+Titus Flavius Caesar Vespasianus Augustus became Emperor at the end of 69 C.E., a tumultuous time known as the Year of the Four Emperors. After a year of political strife and civil war in Rome after the death of the emperor Nero in 68, Vespasian prevailed over the three other leaders who claimed the title of Emperor. Unlike his three predecessors, whose claims to the throne lasted less than a year, he ruled over the Roman Empire until his death in 79. His previous military experience carried over to his reign as emperor. Even after winning the civil war in Rome, Vespasian still had turmoil to address in the vast Roman Empire.  
 
 ![A portrait of Vespasian on the Obverse of an Early Coin, Minted circa. 69](http://ikmk.smb.museum/mk-edit/images/n20/20312/vs_thumb.jpg) A portrait of Vespasian, minted on one of his early coins in 69 C.E. Image courtesy of the Münzkabinett Berlin.
    
@@ -18,24 +18,26 @@ During Vespasian's reign, the Roman Empire spanned from the western coast of the
 
 **Reverse Iconography**
 
-While most of his coins featured the common trope of his image on the obverse, Vespasian exhibits more variety in his reverse designs. There are 438 unique reverse types to complement the obverse portraits. Out of these are frequently-depicted personifications of Victoria (Victory), Equality (Aequitas), Pax (Peace), Spes (Hope), Felicitas (Happiness), and so on. Deities commonly featured on reverses include 
+While most of his coins featured the common trope of his image on the obverse, Vespasian exhibits more variety in his reverse designs. There are 438 unique reverse types to complement the obverse portraits. Out of these are frequently-depicted personifications of Victoria (Victory), Equality (Aequitas), Pax (Peace), Spes (Hope), Felicitas (Happiness), Securitas (Security), and so on. Deities commonly featured on reverses include Mars, the Roman god of war, Ceres, the goddess of the harvest, and Fortuna, the goddess of luck. Personifications of places appear as well, in particular personifications of Rome and Judea during Vespasian's reign.
 
 ![Text Link](http://ikmk.smb.museum/mk-edit/images/n29/29904/rs_opt.jpg) This reverse type, described on the Online Coins of the Roman Empire as "Victory standing right on prow, holding wreath and palm," is the most commonly-occurring image on Vespasian's coins, with this specific design appearing on 50 issues, or roughly 11% of unique reverse types. Victory herself, however, appears in hundreds more issues, with different designs and legends.
-
-
 
 **Vespasian's Heirs**
 
 Analysis of the top five most frequently occurring themes present in his reverse types suggests that Vespasian minted more images of Titus and Domitian, his two heirs, on the reverses of his coins during the first three years of his reign (69-71). As years passed, however, Titus and Domitian appeared less frequently, though remained among the top five most common reverse types until 71. 
 
-Out of the 90 issues on record for Vespasian's coins minted in 69, 16 feature Titus and Domitian together on the reverse, roughly 18% of the coins found, making the image of Titus and Domitian the most common reverse type in 69. In 70, this number is 13 out of 97, or 13%. In 71, Titus and Domitian appeared together in 28 out of 423 issues, 7% of the time. From 72 onward, Titus and Domitian were no longer
+Out of the 90 issues on record for Vespasian's coins minted in 69, 16 feature Titus and Domitian together on the reverse, roughly 18% of the coins found, making the image of Titus and Domitian the most common reverse type in 69. In 70, this number is 13 out of 97, or 13%. In 71, Titus and Domitian appeared together in 28 out of 423 issues, 7% of the time. From 72 onward, Titus and Domitian were no longer among the five most frequent reverse types. 
 
 ![Text Link](http://ikmk.smb.museum/mk-edit/images/n23/23358/rs_thumb.jpg)
 
+Titus and Domitian still appeared on the reverses of Vespasian coins in the later half of his reign; they were no longer the most commonly-used depictions. The two appear separately on issues as well, with Titus more prominent than Domitian. In 72, Titus alone was the most frequently-used reverse type, appearing in 33 out of 200 issues, or 17% of the time. After this point, neither Titus nor Domitian, alone or together, are in the top 5 most frequent reverse types.
+
+Vespasian came to power in a time of crisis: before his military victory in the civil war, each emperor had a very short-lived reign that ended in a violent overthrow. Vespasian did not want to face the same fate as his predecessors. He needed and the Roman Empire needed something that was nonexistent during the time of the previous three emperors: security and stability. One way Vespasian planned to stabilize the conflict-torn empire was by assuring the people that he would not be like the three emperors who ruled briefly before him. He made both his sons heirs to the empire, to prevent another power  vacuum from happening, should he die or be overthrown. Similar to how he made his name and face known throughout the empire by minting coins in his image, Vespasian informed the people of his heirs by minting images of them onto the reverses of his coin to complement his own portrait on the obverses.
+
 ---
---
 
 **Celebrating the Triumph in Judea**
+
 
 ---
 
