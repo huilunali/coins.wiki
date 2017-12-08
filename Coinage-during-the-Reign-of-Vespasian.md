@@ -9,13 +9,13 @@ Titus Flavius Caesar Vespasianus Augustus became Emperor at the end of 69 C.E., 
 
 From numismatic evidence dated to be from the ten years of his reign, excluding 78, for which there is no data, Vespasian is thought to have minted at least 1588 distinct issues of coins. Consistent with Roman imperial customs of the late 1st Century C.E., most of the issues feature the ruling emperor's portrait on the obverse, with the legend stating his name and titles circling around the man's face. Out of the 1588 identified issues, a majority, specifically 1015 issues (roughly 63%), have a depiction of Vespasian on the obverse. 
 
-![Text Link](http://historical.atlas.verbix.com/a70eu.gif) 
-The Roman Empire under Vespasian's reign, map courtesy of http://historical.atlas.verbix.com. 
-
 ---
 **Vespasian's Empire**
 
 During Vespasian's reign, the Roman Empire spanned from the western coast of the Iberian Peninsula (modern-day Spain and Portugal) to Asia Minor (modern-day Turkey) on the eastern Mediterranean. With a new emperor in power, Vespasian had to spread the news of his ascent to the throne across such a massive empire. Coins were commonly used in everyday life and spread rapidly to faraway lands through commerce. By minting his image onto such a large majority of his coins, Vespasian made his face known to his subjects across the Roman Empire.
+
+![Text Link](http://historical.atlas.verbix.com/a70eu.gif) 
+The Roman Empire under Vespasian's reign, map courtesy of http://historical.atlas.verbix.com. 
 
 ---
 
@@ -23,7 +23,9 @@ During Vespasian's reign, the Roman Empire spanned from the western coast of the
 
 While most of his issues featured the common trope of his image on the obverse, Vespasian exhibits more variety in his reverse designs. There are 438 unique reverse types to complement the obverse portraits. Out of these are frequently-depicted personifications of Victoria (Victory), Equality (Aequitas), Pax (Peace), Spes (Hope), Felicitas (Happiness), Securitas (Security), and so on. Deities commonly featured on reverses include Mars, the Roman god of war, Ceres, the goddess of the harvest, and Fortuna, the goddess of luck. Personifications of places appear as well, in particular personifications of Rome and Judea during Vespasian's reign.
 
-![Text Link](http://ikmk.smb.museum/mk-edit/images/n29/29904/rs_opt.jpg) This reverse type, described on the Online Coins of the Roman Empire as "Victory standing right on prow, holding wreath and palm," is the most commonly-occurring image on Vespasian's coins, with this specific design appearing on 50 issues, or roughly 11% of unique reverse types. Victory herself, however, appears in hundreds more issues, with different designs and legends.
+![Text Link](http://ikmk.smb.museum/mk-edit/images/n29/29904/rs_opt.jpg) "Victory standing right on prow, holding wreath and palm," (from the Online Coins on the Roman Empire) is the most commonly-occurring image on Vespasian's coins, 
+
+This specific design appears on 50 issues, or roughly 11% of unique reverse types. Victory herself, however, appears in hundreds more issues, with different designs and legends.
 
 ---
 
@@ -64,26 +66,27 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 ![Text Link](http://ikmk.smb.museum/mk-edit/images/n6/6873/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Vespasian, in military dress, standing right, holding spear and parazonium, foot on helmet; Judaea, right, seated right, under palm-tree." Image courtesy of the Münzkabinett Berlin.
 ---
 
-*Victory and Peace*
+**Victory and Peace**
 
 A recurring pattern in the frequency of Vespasian's reverse iconography is the consistent recurrence of the personifications Victory and Peace. In every year of Vespasian's reign with the exceptions of 69 and 76, Victory and/or Pax are among the top 5 most frequently-used reverse types of the year, if either of them is not the most-commonly used theme that year. 
 
-In 70, Pax appeared in 14 out of 70 issues (making up 20% of issues minted that year) while Victory was the fifth most-frequently used reverse type, occurring 9 times (roughly 13% of the time). 
 
-In 71, Victory was the most often-used type, celebrating Vespasian's triumph in Judea. Pax is the second most-common theme, appearing in 36 out of 423 issues, making up 9% of all the issues created in the year. 
+70: Pax appeared in 14 out of 70 issues (making up 20% of issues minted that year) while Victory was the fifth most-frequently used reverse type, occurring 9 times (roughly 13% of the time). 
 
-In 72, Victory appears in 40 out of 200 issues (20% frequency, second most-common reverse type) and Pax in 13 issues (7%, fourth most-common reverse type).
+71: Victory was the most often-used type, celebrating Vespasian's triumph in Judea. Pax is the second most-common theme, appearing in 36 out of 423 issues, making up 9% of all the issues created in the year. 
 
-In 73, Victory appears in 29 out of 176 issues (16% frequency, most common reverse type) and Pax in 26 issues (15%, second most-common reverse type).
+72: Victory appears in 40 out of 200 issues (20% frequency, second most-common reverse type) and Pax in 13 issues (7%, fourth most-common reverse type).
 
-In 74, Victory appears in 18 out of 124 issues (15% frequency, second most-common reverse type) and Pax in 8 issues (6%, 
+73: Victory appears in 29 out of 176 issues (16% frequency, most common reverse type) and Pax in 26 issues (15%, second most-common reverse type).
+
+74: Victory appears in 18 out of 124 issues (15% frequency, second most-common reverse type) and Pax in 8 issues (6%, 
 fourth most-common reverse type). 
 
-In 75, Victory appears in 28 out of 70 issues (40% frequency, most common reverse type) and Pax in 12 issues (17%, second most-common reverse type).
+75: Victory appears in 28 out of 70 issues (40% frequency, most common reverse type) and Pax in 12 issues (17%, second most-common reverse type).
 
-In 77, Victory appears in 29 out of 237 issues (12% frequency, most common reverse type) and Pax in 14 issues (6%, fifth most-common reverse type).
+77: Victory appears in 29 out of 237 issues (12% frequency, most common reverse type) and Pax in 14 issues (6%, fifth most-common reverse type).
 
-In 79, Victory appears in 8 out of 47 issues (17% frequency, most common reverse type) and Pax in 1 issue (2%, not in five most common reverse types).
+79: Victory appears in 8 out of 47 issues (17% frequency, most common reverse type) and Pax in 1 issue (2%, not in five most common reverse types).
 
 ---
 
