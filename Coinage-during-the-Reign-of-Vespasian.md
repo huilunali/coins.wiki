@@ -15,7 +15,7 @@ The Roman Empire under Vespasian's reign, map courtesy of http://historical.atla
 ---
 **Vespasian's Empire**
 
-During Vespasian's reign, the Roman Empire spanned from the western coast of the Iberian Peninsula (modern-day Spain and Portugal) to Asia Minor (modern-day Turkey) on the eastern Mediterranean. With a new emperor in power, Vespasian had to spread the news of his ascent to the throne across such a massive empire. Coins were an ideal medium for this: they were commonly used in everyday life and spread rapidly to faraway lands through commerce. By minting his image onto such a large majority of his coins, Vespasian made his face known to his subjects across the Roman Empire; during Vespasian's reign, the people knew their emperor's face from his coins.
+During Vespasian's reign, the Roman Empire spanned from the western coast of the Iberian Peninsula (modern-day Spain and Portugal) to Asia Minor (modern-day Turkey) on the eastern Mediterranean. With a new emperor in power, Vespasian had to spread the news of his ascent to the throne across such a massive empire. Coins were commonly used in everyday life and spread rapidly to faraway lands through commerce. By minting his image onto such a large majority of his coins, Vespasian made his face known to his subjects across the Roman Empire.
 
 ---
 
@@ -44,6 +44,7 @@ Images courtesy of the Münzkabinett Berlin and the British Museum, respectively
 Titus and Domitian still appeared on the reverses of Vespasian coins in the later half of his reign; they were no longer the most commonly-used depictions. The two appear separately on issues as well, with Titus more prominent than Domitian. In 72, Titus alone was the most frequently-used reverse type, appearing in 33 out of 200 issues, or 17% of the time. After this point, neither Titus nor Domitian, alone or together, are in the top 5 most frequent reverse types.
 
 Vespasian came to power in a time of crisis: before his military victory in the civil war, each emperor had a very short-lived reign that ended in a violent overthrow. He did not want to face the same fate as his predecessors. One way Vespasian planned to stabilize the conflict-torn empire was by assuring the people that he would not be like the three emperors who ruled briefly before him. He made both his sons heirs to the empire, to prevent another power  vacuum from happening, should he die or be overthrown. Similar to how he made his name and face known throughout the empire by minting issues in his image, Vespasian informed the people of his heirs by minting images of them onto the reverses of his coins to complement his own portrait on the obverses.
+
 ---
 
 **Victory in Judea**
@@ -55,7 +56,7 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 ![Text Link](http://www.ikmk.at/mk-edit/images/n58/58595/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Victory standing right, resting left foot on helmet, inscribing OB CIV SERV on shield attached to palm-tree; Judaea seated right." Image courtesy of the Münzkabinett Berlin.
 
 ---
-*Celebrating Vespasian's Triumph*
+**Celebrating Vespasian's Triumph**
 
 10 out of the 124 issues with Victory show Vespasian himself with the personification, connecting the emperor with his triumph. Vespasian himself even also appears alongside Judea, replacing the role of Victory as seen in more common issues. In many reverse types, Judea is a small, vulnerable figure, sitting next to a palm tree, with either a larger and more powerful Victory or Vespasian on the other side. This iconography symbolize Vespasian's great victory over Judea, crushed and helpless after the Siege of Jerusalem.
 
