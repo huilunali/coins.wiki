@@ -7,7 +7,7 @@ Titus Flavius Caesar Vespasianus Augustus became Emperor at the end of 69 C.E., 
 ---
 **The Face of Vespasian's Coins**
 
-From numismatic evidence dated to be from his reign, Vespasian is thought to have minted at least 1588 distinct issues of coins. Consistent with Roman imperial customs of the late 1st Century C.E., most of the issues feature the ruling emperor's portrait on the obverse, with the legend stating his name and titles circling around the man's face. Out of the 1588 identified issues, a majority, specifically 1015 issues (roughly 63%), have a depiction of Vespasian on the obverse. 
+From numismatic evidence dated to be from the ten years of his reign, excluding 78, for which there is no data, Vespasian is thought to have minted at least 1588 distinct issues of coins. Consistent with Roman imperial customs of the late 1st Century C.E., most of the issues feature the ruling emperor's portrait on the obverse, with the legend stating his name and titles circling around the man's face. Out of the 1588 identified issues, a majority, specifically 1015 issues (roughly 63%), have a depiction of Vespasian on the obverse. 
 
 ![Text Link](http://historical.atlas.verbix.com/a70eu.gif) 
 The Roman Empire under Vespasian's reign, map courtesy of http://historical.atlas.verbix.com. 
@@ -50,8 +50,23 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 
 *Victory and Peace*
 
+A recurring pattern in the frequency of Vespasian's reverse iconography is the consistent recurrence of the personifications Victory and Peace. In every year of Vespasian's reign with the exceptions of 69 and 76, Victory and/or Pax are among the top 5 most frequently-used reverse types of the year, if either of them is not the most-commonly used theme that year. 
+
+In 70, Pax appeared in 14 out of 70 issues (making up 20% of issues minted that year) while Victory was the fifth most-frequently used reverse type, occurring 9 times (roughly 13% of the time). 
+In 71, Victory was the most often-used type, celebrating Vespasian's triumph in Judea. Pax is the second most-common theme, appearing in 36 out of 423 issues, making up 9% of all the issues created in the year. 
+In 72, Victory appears in 40 out of 200 issues (20% frequency, second most-common reverse type) and Pax in 13 issues (7%, fourth most-common reverse type).
+In 73, Victory appears in 29 out of 176 issues (16% frequency, most common reverse type) and Pax in 26 issues (15%, second most-common reverse type).
+In 74, Victory appears in 18 out of 124 issues (15% frequency, second most-common reverse type) and Pax in 8 issues (6%, fourth most-common reverse type). 
+In 75, Victory appears in 28 out of 70 issues (40% frequency, most common reverse type) and Pax in 12 issues (17%, second most-common reverse type).
+In 77, Victory appears in 29 out of 237 issues (12% frequency, most common reverse type) and Pax in 14 issues (6%, fifth most-common reverse type).
+In 79, Victory appears in 8 out of 47 issues (17% frequency, most common reverse type) and Pax in 1 issue (2%, not in five most common reverse types).
+
 ---
 
-**Vespasian's Reverse Iconography, as a Whole**
+**An Overall Pattern in Vespasian Reverse Iconography**
 
----
+With this data, there appears to be a subtle pattern in the evolution of Vespasian's reverse iconography. In the first two years of his reign, Vespasian created fewer than 100 issues per year and featured his two heirs most commonly on the reverse of his coins. This is possibly due to the fact that Vespasian came to power in a time when emperors lost power within one year; he wanted to solidify the people's view on him and his heirs, assuring them that he would bring a time of stability and security. 
+
+There is a large increase in new issues in 71, one year after his significant victory in Judea. An overwhelming number of these issues depict the personified Victory in a powerful position over a weakened Judea, with some issues even having the emperor himself holding power over the defeated force. 
+
+Victory and Pax are, through most of the data, prominent personifications on the reverse types of Vespasian's issues. They are among the five most common reverse types almost every year. From 71 onward, Vespasian begins to favor images of personifications such as Roma, Felicitas, Aequitas, and Spes. Perhaps after his victory in Judea, the emperor has found himself in a more secure position on the throne and focused in creating more issues promising further prosperity for Rome.  
