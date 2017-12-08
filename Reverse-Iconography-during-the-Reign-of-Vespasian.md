@@ -5,7 +5,7 @@ Titus Flavius Caesar Vespasianus Augustus became Emperor at the end of 69 C.E., 
 ![A portrait of Vespasian on the Obverse of an Early Coin, Minted circa. 69](http://ikmk.smb.museum/mk-edit/images/n20/20312/vs_thumb.jpg) A portrait of Vespasian, minted on one of his early coins in 69 C.E. Image courtesy of the Münzkabinett Berlin.
    
 ---
-**The Face and Frequency of Vespasian's Coins**
+**The Face of Vespasian's Coins**
 
 From numismatic evidence dated to be from his reign, Vespasian is thought to have minted at least 1588 distinct issues of coins. Consistent with Roman imperial customs of the late 1st Century C.E., most of the issues feature the ruling emperor's portrait on the obverse, with the legend stating his name and titles circling around the man's face. Out of the 1588 identified issues, a majority, specifically 1015 issues (roughly 63%), have a depiction of Vespasian on the obverse. 
 
@@ -40,9 +40,16 @@ Vespasian came to power in a time of crisis: before his military victory in the 
 
 During Vespasian's reign, there was strife away from Rome. The Great Jewish Revolt broke out in Judea (modern-day Israel), escalating a conflict between the Romans and the Judean forces. Vespasian's son Titus fought in Judea to suppress the revolt ultimately defeated the rebel forces at the Siege of Jerusalem. 
 
-One year after Titus great victory in Judea, Vespasian minted over 400 issues, a large increase from the previous numbers of 90 and 97 issues in 69 and 70, respectively. Out of the 423 recorded issues for 71, 124 feature Victory, on approximately 29% issues created in 71. Among the 124 issues with Victory depicted in some aspect, 75 show Victory alone, while 19 have Victory with Roma, the personification of Rome. 15 show Victory with a personification of Judea, with the latter commonly in a pose of mourning and Victory in a dominant pose over her.          
+One year after Titus great victory in Judea, Vespasian minted over 400 issues, a large increase from the previous numbers of 90 and 97 issues in 69 and 70, respectively. Out of the 423 recorded issues for 71, 124 feature Victory, on approximately 29% issues created in 71. Among the 124 issues with Victory depicted in some aspect, 75 show Victory alone, while 19 have Victory with Roma, the personification of Rome. 15 show Victory with a personification of Judea, with the latter commonly in a pose of mourning next to a palm tree and Victory in a dominant pose on the other side. 
 
-![Text Link](http://www.ikmk.at/mk-edit/images/n58/58595/rs_opt.jpg) 
+![Text Link](http://www.ikmk.at/mk-edit/images/n58/58595/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Victory standing right, resting left foot on helmet, inscribing OB CIV SERV on shield attached to palm-tree; Judaea seated right." Image courtesy of the Münzkabinett Berlin.
+
+10 out of the 124 issues with Victory show Vespasian himself with the personification, connecting the emperor with his triumph. Vespasian himself even also appears alongside Judea, replacing the role of Victory as seen in more common issues. In many reverse types, Judea is a small, vulnerable figure, sitting next to a palm tree, with either a larger and more powerful Victory or Vespasian on the other side. This iconography symbolize Vespasian's great victory over Judea, crushed and helpless after the Siege of Jerusalem.
+
+![Text Link](http://ikmk.smb.museum/mk-edit/images/n6/6873/rs_opt.jpg) This reverse type is described on the Online Coins of the Roman Empire as "“Vespasian, in military dress, standing right, holding spear and parazonium, foot on helmet; Judaea, right, seated right, under palm-tree." Image courtesy of the Münzkabinett Berlin.
+
+*Victory and Peace*
+
 ---
 
 **Vespasian's Reverse Iconography, as a Whole**
