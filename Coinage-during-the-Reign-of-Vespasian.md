@@ -68,12 +68,20 @@ One year after Titus great victory in Judea, Vespasian minted over 400 issues, a
 A recurring pattern in the frequency of Vespasian's reverse iconography is the consistent recurrence of the personifications Victory and Peace. In every year of Vespasian's reign with the exceptions of 69 and 76, Victory and/or Pax are among the top 5 most frequently-used reverse types of the year, if either of them is not the most-commonly used theme that year. 
 
 In 70, Pax appeared in 14 out of 70 issues (making up 20% of issues minted that year) while Victory was the fifth most-frequently used reverse type, occurring 9 times (roughly 13% of the time). 
+
 In 71, Victory was the most often-used type, celebrating Vespasian's triumph in Judea. Pax is the second most-common theme, appearing in 36 out of 423 issues, making up 9% of all the issues created in the year. 
+
 In 72, Victory appears in 40 out of 200 issues (20% frequency, second most-common reverse type) and Pax in 13 issues (7%, fourth most-common reverse type).
+
 In 73, Victory appears in 29 out of 176 issues (16% frequency, most common reverse type) and Pax in 26 issues (15%, second most-common reverse type).
-In 74, Victory appears in 18 out of 124 issues (15% frequency, second most-common reverse type) and Pax in 8 issues (6%, fourth most-common reverse type). 
+
+In 74, Victory appears in 18 out of 124 issues (15% frequency, second most-common reverse type) and Pax in 8 issues (6%, 
+fourth most-common reverse type). 
+
 In 75, Victory appears in 28 out of 70 issues (40% frequency, most common reverse type) and Pax in 12 issues (17%, second most-common reverse type).
+
 In 77, Victory appears in 29 out of 237 issues (12% frequency, most common reverse type) and Pax in 14 issues (6%, fifth most-common reverse type).
+
 In 79, Victory appears in 8 out of 47 issues (17% frequency, most common reverse type) and Pax in 1 issue (2%, not in five most common reverse types).
 
 ---
